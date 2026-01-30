@@ -1,6 +1,6 @@
 # Cowork Guidelines (Karpathy-Inspired)
 
-Un skill pour Claude Cowork qui réduit les erreurs courantes des LLM lors du codage.
+Un skill pour Claude Cowork qui réduit les erreurs courantes des LLM lors de l'utilisation de Cowork.
 
 ## Le problème
 
